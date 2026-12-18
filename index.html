@@ -33,12 +33,14 @@ a{color:inherit}
 .hero:before{content:"";position:absolute;inset:0;background:repeating-conic-gradient(from 0deg at 50% 75%,rgba(255,255,255,.05) 0 6deg,transparent 6deg 14deg)}
 .nav{position:relative;display:flex;justify-content:space-between;align-items:center;z-index:2}
 .logo{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:.2em;font-size:12px;line-height:1.2}
-.hero-in{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr 1fr;gap:20px;align-items:end;margin-top:28px}
+.hero-in{position:relative;z-index:2;max-width:820px;margin:44px auto 0;text-align:center;padding-bottom:30px}
+.hero-in .lead{margin-left:auto;margin-right:auto;max-width:620px}
+.hero-in .meta,.hero-in .cd{justify-content:center}
 .pill{display:inline-block;background:var(--y);color:var(--ink);font-weight:800;letter-spacing:.12em;font-size:13px;padding:7px 16px;border-radius:999px;box-shadow:0 4px 0 #c98f00}
 h1{margin-top:16px;font-weight:900;line-height:1;letter-spacing:-.01em}
 h1 .k{display:block;font-size:22px;font-weight:800;letter-spacing:.04em;margin-bottom:6px}
-h1 .w{display:block;font-size:clamp(44px,7vw,74px);text-shadow:0 4px 0 #0a2a9a}
-h1 .yy{display:block;font-size:clamp(38px,6.2vw,66px);color:var(--y);text-shadow:0 4px 0 #8a5a00}
+h1 .w{display:block;font-size:clamp(46px,8vw,88px);text-shadow:0 4px 0 #0a2a9a}
+h1 .yy{display:block;font-size:clamp(40px,7vw,78px);color:var(--y);text-shadow:0 4px 0 #8a5a00}
 .lead{margin-top:16px;font-size:16px;line-height:1.6;opacity:.95;max-width:520px}
 .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
 .meta div{background:#fff;color:var(--ink);border-radius:14px;padding:9px 14px;min-width:120px}
@@ -105,7 +107,6 @@ footer{background:var(--b1);color:#cfd9ff;text-align:center;padding:30px 20px;fo
 .sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none}
 .sticky .btn{width:100%;font-size:17px;padding:15px}
 @media(max-width:820px){
- .hero-in{grid-template-columns:1fr}
  .duo{height:400px;margin-top:-10px}.duo .a{height:360px;left:0}.duo .b{height:385px;right:-4%}
  .hero .btn{width:100%}
  .spk,.pts{grid-template-columns:1fr}
@@ -139,10 +140,6 @@ footer{background:var(--b1);color:#cfd9ff;text-align:center;padding:30px 20px;fo
     </div>
     <a href="#daftar" class="btn">DAFTAR GRATIS SEKARANG →</a>
     <div class="cd" id="cd"></div>
-   </div>
-   <div class="duo">
-    <img class="a" src="aset/javas.png" alt="Javas Hasthoka Amodha">
-    <img class="b" src="aset/sabrina.png" alt="Sabrina Hakim">
    </div>
   </div>
  </div>
