@@ -16,7 +16,7 @@
 window.SEVCO = {
   ENDPOINT: "https://script.google.com/macros/s/AKfycbyR4CLLws7-shv35Xq6dtmRCuEzuG8ucSadYS5QaZPoKuhvFkzAZL3dZnAlML_Y5_9N/exec",          // URL Web App Google Apps Script (lihat apps-script.gs)
   WA_GRUP: "",           // link grup WhatsApp peserta (opsional, tombol muncul setelah daftar)
-  PIXEL_ID: "",          // ID Meta Pixel (opsional)
+  PIXEL_ID: "2400155904151372", // Meta Pixel "Sevco" (BM Lafuan)
   ACARA: "2026-12-22T19:30:00+07:00"
 };
 </script>
@@ -302,9 +302,12 @@ footer{background:var(--b1);color:#cfd9ff;text-align:center;padding:30px 20px;fo
   var first=null;Object.keys(bad).forEach(function(k){show(k,bad[k]);if(bad[k]&&!first)first=k});
   if(first){var el=f.querySelector('#'+first)||f.querySelector('[data-group="'+first+'"]');el&&el.scrollIntoView({behavior:'smooth',block:'center'});return}
   var b=document.getElementById('kirim');b.disabled=true;b.textContent='Mengirim…';
-  var body=new URLSearchParams(Object.assign({},d,utm,{halaman:location.href,perangkat:navigator.userAgent}));
+  var eid='lead-'+Date.now()+'-'+Math.random().toString(36).slice(2,10);
+  function ck(n){var m=document.cookie.match('(?:^|; )'+n+'=([^;]*)');return m?decodeURIComponent(m[1]):''}
+  var fbc=ck('_fbc')||(utm.fbclid?'fb.1.'+Date.now()+'.'+utm.fbclid:'');
+  var body=new URLSearchParams(Object.assign({},d,utm,{halaman:location.href,perangkat:navigator.userAgent,event_id:eid,fbp:ck('_fbp'),fbc:fbc}));
   var done=function(){
-   if(window.fbq)fbq('track','Lead',{content_name:'Webinar CPNS Bea Cukai & Pajak'});
+   if(window.fbq)fbq('track','Lead',{content_name:'Webinar CPNS Bea Cukai & Pajak'},{eventID:eid});
    f.style.display='none';var ok=document.getElementById('ok');ok.style.display='block';
    document.getElementById('okNama').textContent=d.nama.split(' ')[0];
    if(C.WA_GRUP){var w=document.getElementById('okWa');w.href=C.WA_GRUP;w.style.display='inline-flex'}
