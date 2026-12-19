@@ -289,6 +289,7 @@ footer{background:var(--b1);color:#cfd9ff;text-align:center;padding:30px 20px;fo
  // UTM
  var q=new URLSearchParams(location.search),utm={};
  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'].forEach(function(k){if(q.get(k))utm[k]=q.get(k)});
+ var SRC={fb:'facebook',ig:'instagram',an:'audience_network',msg:'messenger',th:'threads'};if(utm.utm_source&&SRC[utm.utm_source])utm.utm_source=SRC[utm.utm_source];
 
  var f=document.getElementById('f');
  function show(k,on){var e=f.querySelector('.err[data-for="'+k+'"]');if(e)e.style.display=on?'block':'none'}
