@@ -69,7 +69,8 @@ h2{font-weight:900;font-size:clamp(26px,4vw,36px);line-height:1.15;margin-top:8p
 .tag{display:inline-block;white-space:nowrap;background:var(--y);font-weight:800;font-size:11px;letter-spacing:.05em;padding:4px 10px;border-radius:7px}
 .sc h3{font-size:19px;font-weight:800;line-height:1.25;margin-top:10px}
 .sc p{font-size:14px;color:var(--mut);line-height:1.5;margin-top:6px}
-.spk.one{grid-template-columns:1fr;max-width:640px}
+.spk.one{grid-template-columns:1fr;max-width:640px;margin-left:auto;margin-right:auto}
+.pusat{text-align:center}.pusat .sub{margin-left:auto;margin-right:auto}.pusat .sc{text-align:left}
 .news{background:#fff;border-radius:22px;padding:22px;display:flex;gap:18px;align-items:flex-start;box-shadow:0 10px 30px rgba(20,56,214,.10);border-left:10px solid #e30613}
 .news .nic{flex:none;background:#e30613;color:#fff;font-weight:900;font-size:12px;letter-spacing:.12em;padding:8px 10px;border-radius:10px;text-align:center;line-height:1.2}
 .news h3{font-size:clamp(19px,3vw,24px);font-weight:900;line-height:1.25}.news h3 em{font-style:normal;color:#e30613}
@@ -119,6 +120,8 @@ footer{background:var(--b1);color:#cfd9ff;text-align:center;padding:30px 20px;fo
  .sc{grid-template-columns:120px 1fr}
  .bonus{flex-direction:column;text-align:center}
  .news{flex-direction:column;gap:12px;padding:20px 18px}
+ .pusat .sc{grid-template-columns:1fr;text-align:center;max-width:360px;margin:0 auto}
+ .pusat .sc .ph{min-height:0;height:260px}.pusat .sc .ph img{width:auto;height:100%;transform:translateY(4%)}
  .news .nic br{display:none}.news .nic{letter-spacing:.08em}
  .sticky.on{display:block}
  footer{padding-bottom:96px}
@@ -167,7 +170,7 @@ footer{background:var(--b1);color:#cfd9ff;text-align:center;padding:30px 20px;fo
 </section>
 
 <section>
- <div class="wrap">
+ <div class="wrap pusat">
   <div class="eyebrow">PEMBICARA</div>
   <h2>Langsung dari orang dalam Bea Cukai</h2>
   <p class="sub">Bukan teori. Ia sudah melewati seleksinya dan sekarang bekerja di instansi yang kamu incar.</p>
