@@ -15,7 +15,7 @@
 /* ====== PENGATURAN — isi di sini ====== */
 window.SEVCO = {
   ENDPOINT: "https://script.google.com/macros/s/AKfycbyR4CLLws7-shv35Xq6dtmRCuEzuG8ucSadYS5QaZPoKuhvFkzAZL3dZnAlML_Y5_9N/exec",          // URL Web App Google Apps Script (lihat apps-script.gs)
-  WA_GRUP: "",           // link grup WhatsApp peserta (opsional, tombol muncul setelah daftar)
+  WA_GRUP: "https://chat.whatsapp.com/CbLrhHrQdKVK2YCl719hz9",           // link grup WhatsApp peserta (opsional, tombol muncul setelah daftar)
   PIXEL_ID: "2400155904151372", // Meta Pixel "Sevco" (BM Lafuan)
   ACARA: "2026-12-22T19:30:00+07:00",
   FORM: "beacukai"   // dikirim ke Apps Script → tab "Pendaftar Bea Cukai"
@@ -273,8 +273,9 @@ footer{background:var(--b1);color:#cfd9ff;text-align:center;padding:30px 20px;fo
    <div class="ok" id="ok">
     <div class="ck">✓</div>
     <h3>Pendaftaran berhasil!</h3>
-    <p>Terima kasih, <b id="okNama"></b>. Link Zoom akan dikirim ke WhatsApp kamu sebelum acara.<br>Selasa, 22 Desember 2026 · 19.30 WIB.</p>
-    <a class="btn" id="okWa" href="#" target="_blank" rel="noopener" style="display:none;margin-top:20px">GABUNG GRUP WHATSAPP PESERTA</a>
+    <p>Terima kasih, <b id="okNama"></b>. Selasa, 22 Desember 2026 · 19.30 WIB.</p>
+    <p style="color:#0f172a;font-weight:700;margin-top:14px">Langkah terakhir: <u>wajib masuk grup WhatsApp peserta</u> — link Zoom &amp; pengingat acara dibagikan di grup.</p>
+    <a class="btn" id="okWa" href="#" target="_blank" rel="noopener" style="display:none;margin-top:20px">MASUK GRUP WHATSAPP WEBINAR →</a>
    </div>
   </div>
  </div>
